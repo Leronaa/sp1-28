@@ -1,0 +1,220 @@
+{
+  "name": "Tomb Raider (USA) (Rev 2)",
+  "system": "psx",
+  "file": "tomb-raider-usa-rev-2.zip",
+  "size": 430723049,
+  "md5": "1e4e96fceaa2c897b92e56a2450542cf",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part000",
+      "size": 10485760,
+      "md5": "e3beb2beab25698330db5a18e5c0d783"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part001",
+      "size": 10485760,
+      "md5": "9eeb0e648e498bdec87e82ecd5ae3259"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part002",
+      "size": 10485760,
+      "md5": "b807e3ab87c326452a4fd39dca50acfd"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part003",
+      "size": 10485760,
+      "md5": "8db7d2d731617fb1657342c63f0be786"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part004",
+      "size": 10485760,
+      "md5": "06c6b0994289540c6e7a20a5b398ab7c"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part005",
+      "size": 10485760,
+      "md5": "206dd304c0e2901c01500ed141c6c137"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part006",
+      "size": 10485760,
+      "md5": "8d84798cbed447c3f09b2f839e059e39"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part007",
+      "size": 10485760,
+      "md5": "cd54af82981d6f990d50701ef84b20b5"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part008",
+      "size": 10485760,
+      "md5": "79be2659710ad862eb8a241fd2a4afcb"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part009",
+      "size": 10485760,
+      "md5": "6f7ea4c277dbf7b9f1aa204cbc31c19d"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part010",
+      "size": 10485760,
+      "md5": "2fc6466653396ae32f8e3d25f7c8f1cf"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part011",
+      "size": 10485760,
+      "md5": "ca3333613c42f3040fe4e79df651dce9"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part012",
+      "size": 10485760,
+      "md5": "f4098d2c4b55c9cd1e7cc0e4ac84e7cf"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part013",
+      "size": 10485760,
+      "md5": "2c2c97cd7648a9c85e50e64587992dc8"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part014",
+      "size": 10485760,
+      "md5": "26df5ddca0566efe8f513460b364a96e"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part015",
+      "size": 10485760,
+      "md5": "4fc8b0d14e69fa57002be7ca7099e418"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part016",
+      "size": 10485760,
+      "md5": "2950238ca723110ebea21f08db61382e"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part017",
+      "size": 10485760,
+      "md5": "a6aa8168906e4c75527cf85d83a47596"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part018",
+      "size": 10485760,
+      "md5": "c564ae0447a02d808b29ee218446dcdb"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part019",
+      "size": 10485760,
+      "md5": "d71cc62d809cd4b11b5a3cf89384e849"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part020",
+      "size": 10485760,
+      "md5": "4ec23cead5925290e9081aecff63902a"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part021",
+      "size": 10485760,
+      "md5": "f2ce51106c3fe818374eb6c91822b81e"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part022",
+      "size": 10485760,
+      "md5": "cf98f3fe66e7790242c49b3cc387bb14"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part023",
+      "size": 10485760,
+      "md5": "11240be6f6ff894a5924289f73a4515e"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part024",
+      "size": 10485760,
+      "md5": "c1dbdff3989fb3eedea9deb223c0d2e9"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part025",
+      "size": 10485760,
+      "md5": "76a350f115656a6d9718b8342b66d914"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part026",
+      "size": 10485760,
+      "md5": "42b9c5399e9c5ee96b819a8e73bb6e5a"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part027",
+      "size": 10485760,
+      "md5": "20917c728b6b6078cb0306fc26893e01"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part028",
+      "size": 10485760,
+      "md5": "2c754a0a872c63ee2671ab2fb8bea075"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part029",
+      "size": 10485760,
+      "md5": "98bf9e2d64ecdbf1c8e816d21326075f"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part030",
+      "size": 10485760,
+      "md5": "39b22bd79d369f356d09ca26a5839a4b"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part031",
+      "size": 10485760,
+      "md5": "20b86691634e1dc742b37a8857bbfa9c"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part032",
+      "size": 10485760,
+      "md5": "b098a785b9d1997b76ed28673a7a0acf"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part033",
+      "size": 10485760,
+      "md5": "75a0518d6b1fe1d8dccca212536eb36c"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part034",
+      "size": 10485760,
+      "md5": "23c44feac0b27b7af4b76146d3d1a29b"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part035",
+      "size": 10485760,
+      "md5": "53dbd3bfd9737dcca5adf50fa07302e4"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part036",
+      "size": 10485760,
+      "md5": "059b036e1ad5cccfc619a6869edf2b2d"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part037",
+      "size": 10485760,
+      "md5": "f38c156c8fec395f8845278243844cc4"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part038",
+      "size": 10485760,
+      "md5": "0fb504d647139df1a6d616dacf837546"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part039",
+      "size": 10485760,
+      "md5": "ce60404432ce5497d5d3d99a109ab07d"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part040",
+      "size": 10485760,
+      "md5": "50528813dd30174aa92caaa88cf30642"
+    },
+    {
+      "name": "tomb-raider-usa-rev-2.zip.part041",
+      "size": 806889,
+      "md5": "3cfaafd138bfd89363a8639299a9d311"
+    }
+  ]
+}
